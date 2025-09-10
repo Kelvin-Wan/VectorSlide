@@ -10,6 +10,8 @@ Integrated Image Generation: Generates unique, relevant images for each slide us
 
 Simple Form Trigger: Starts the entire process from a simple web form, making the workflow easy to use for anyone.
 
+<img width="1614" height="376" alt="image" src="https://github.com/user-attachments/assets/f28720ce-a414-4392-bf12-a6dec1997591" />
+
 ⚙️ How It Works
 The entire process is orchestrated by a single n8n workflow.
 
